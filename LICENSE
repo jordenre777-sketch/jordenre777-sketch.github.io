@@ -1,0 +1,23 @@
+Copyright (c) 2026 Rook · Fisch Studio. All rights reserved.
+
+This repository contains only short redirect pages and notices. It contains no
+app source code and no built app files. The live app is proprietary and is not
+open source.
+
+No permission is granted to copy, modify, merge, publish, distribute,
+sublicense, sell, host, or otherwise use any part of the live app or this
+repository without the prior written permission of the copyright holder.
+Viewing the public websites does not grant any license to reuse their files or
+content.
+
+Third-party components and content used by the live app keep their own licenses
+or terms. This proprietary notice does not replace or restrict those rights.
+The live app includes Stockfish 19 / stockfish.js (GPL-3.0), Maia Bata weights
+and attribution, Cormorant Garamond, DM Sans and Lora fonts (SIL Open Font
+License 1.1), Tesseract.js and tesseract.js-core (Apache-2.0) with tessdata
+language data, and WordNet 3.1 dictionary data. Fisch and Roblox names, game
+data, and community-sourced wiki text and backstory notes belong to their
+respective owners. This is an unofficial fan project and is not affiliated with
+Roblox or Fisch.
+
+All other rights are reserved.
